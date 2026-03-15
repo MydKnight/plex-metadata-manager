@@ -1,0 +1,181 @@
+{
+	"info": {
+		"_postman_id": "b5e9bc84-16c1-43b0-ae60-5d2d362be865",
+		"name": "Plex",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "676209",
+		"_collection_link": "https://blue-moon-778735.postman.co/workspace/Southern-Company-APIs~a2fc5266-998b-471d-839d-195df8f282d6/collection/676209-b5e9bc84-16c1-43b0-ae60-5d2d362be865?action=share&source=collection_link&creator=676209"
+	},
+	"item": [
+		{
+			"name": "Plex Sign On",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "X-Plex-Product",
+						"value": "Postman",
+						"type": "text"
+					},
+					{
+						"key": "X-Plex-Version",
+						"value": "1.0.0",
+						"type": "text"
+					},
+					{
+						"key": "X-Plex-Client-Identifier",
+						"value": "ub9ym_bXLkGMEDzqYUP5",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"login\": \"MydKnight\",\r\n  \"password\": \"BE#E*oIOG2aa&V5c\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://plex.tv/api/v2/users/signin",
+					"protocol": "https",
+					"host": [
+						"plex",
+						"tv"
+					],
+					"path": [
+						"api",
+						"v2",
+						"users",
+						"signin"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Plex Resources",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "X-Plex-Product",
+						"value": "Postman",
+						"type": "text"
+					},
+					{
+						"key": "X-Plex-Version",
+						"value": "1.0.0",
+						"type": "text"
+					},
+					{
+						"key": "X-Plex-Token",
+						"value": "d_kGPev3qHyaNjQsEEZb",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"login\": \"MydKnight\",\r\n  \"password\": \"BE#E*oIOG2aa&V5c\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://plex.tv/api/resources",
+					"protocol": "https",
+					"host": [
+						"plex",
+						"tv"
+					],
+					"path": [
+						"api",
+						"resources"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Plex Libraries",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "X-Plex-Product",
+						"value": "Postman",
+						"type": "text"
+					},
+					{
+						"key": "X-Plex-Version",
+						"value": "1.0.0",
+						"type": "text"
+					},
+					{
+						"key": "X-Plex-Token",
+						"value": "d_kGPev3qHyaNjQsEEZb",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"login\": \"MydKnight\",\r\n  \"password\": \"BE#E*oIOG2aa&V5c\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://47.146.19.243:32400/library/sections",
+					"protocol": "http",
+					"host": [
+						"47",
+						"146",
+						"19",
+						"243"
+					],
+					"port": "32400",
+					"path": [
+						"library",
+						"sections"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
